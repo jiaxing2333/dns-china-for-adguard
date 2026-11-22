@@ -1,6 +1,6 @@
 # dns-china-for-adguard
 
-Last updated on: 2026-11-15 05:45:07.241851
+Last updated on: 2026-11-22 05:58:05.356610
 
 ## how to use
 
